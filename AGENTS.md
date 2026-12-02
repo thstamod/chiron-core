@@ -111,6 +111,8 @@ those provide UI or shared-schema coverage.
 - Version changes to prompts, extraction rules, formulas, or scoring semantics; preserve the
   ability to interpret previously stored results.
 - The earnings score is not a calibrated probability or a promise of positive stock returns.
+- Keep Core contributor context public and committed. Do not rely on ignored `_*.md` working notes;
+  private cross-repository context belongs outside Core.
 
 ## External services and database changes
 
